@@ -9,7 +9,7 @@ https://cdn.jsdelivr.net/gh/anhngocnguyen1034/ardraw-assets@main/<folder>/manife
 
 | Folder | Manifest | Files |
 |---|---|---|
-| `topics/` | `topics[]` with `id`, `name`, `cover`, `images[]` (paths relative to `baseUrl`) | `topics/<topic-id>/*.png` |
+| `topics/` | `topics[]` with `id`, `name`, `cover`, `images[]` (paths relative to `baseUrl`) | `topics/<topic-id>/*.webp` |
 
 ## Adding content
 
