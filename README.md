@@ -15,7 +15,10 @@ https://cdn.jsdelivr.net/gh/anhngocnguyen1034/ardraw-assets@main/<folder>/manife
 
 1. Add the images under `topics/<topic-id>/`, then the entry in `topics/manifest.json`
    (paths are relative to its `baseUrl`).
-2. Bump `version` in the manifest.
+2. Commit and push the images first. Then set the manifest's `baseUrl` to
+   `https://cdn.jsdelivr.net/gh/anhngocnguyen1034/ardraw-assets@<that-commit-sha>/topics`
+   and bump `version`. Pinning images to a commit keeps their URLs immutable, so the CDN never
+   serves a stale `@main` for them (stale `@main` can also hit jsDelivr's 50 MB package limit).
 3. Push to `main`, then purge the CDN cache so devices see it right away
    (otherwise jsDelivr refreshes `@main` within ~12 h):
 
